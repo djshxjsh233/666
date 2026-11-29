@@ -18,8 +18,8 @@ var rule = {
     limit:20,
     play_parse:true,
     推荐:'',
-    lazy:'js:let h=getHtml(input);let m=h.match(/now=base64decode\\("([^"]*)"\\)/);if(m){input=base64Decode(m[1])}',
-    一级:'li[data-tid];h2 a&&Text;img&&src;.hdtag&&Text;a.pic&&href',
+    lazy:'',
+    一级:'',
     二级:{
         title:'h1.detail-title&&Text',
         img:'.detail-poster img&&src',
@@ -29,5 +29,11 @@ var rule = {
         list_text:'body&&Text',
         list_url:'body&&href'
     },
-    搜索:'li[data-tid];h2 a&&Text;img&&src;.hdtag&&Text;a.pic&&href',
+    搜索:'',
 };
+
+var PROBE = 'js:var r=[];r.push("dollar="+(typeof $));r.push("pdfa="+(typeof pdfa));r.push("pdfh="+(typeof pdfh));r.push("pd="+(typeof pd));r.push("getHtml="+(typeof getHtml));r.push("request="+(typeof request));r.push("cheerio="+(typeof cheerio));r.push("HOST="+(typeof HOST));r.push("b64="+(typeof base64Decode));var d=[{vod_id:"z",vod_name:"PROBE "+r.join(" | "),vod_pic:"",vod_remarks:"probe",vod_content:""}];setResult2({page:1,pagecount:1,limit:20,total:1,list:d});';
+
+rule.一级 = PROBE;
+rule.搜索 = PROBE;
+rule.lazy = '';
