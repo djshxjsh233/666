@@ -9,8 +9,7 @@
       "quickSearch": 0,
       "filterable": 0
     },
-
-{
+    {
       "key": "原创",
       "name": "☀原创┃不卡",
       "type": 3,
@@ -20,7 +19,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
-    },       
+    },
     {
       "key": "短剧",
       "name": "上头┃短剧",
@@ -42,7 +41,7 @@
       "playerType": 2,
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
-        {
+    {
       "key": "文采",
       "name": "文采┃秒播",
       "type": 3,
@@ -53,7 +52,6 @@
       "changeable": 1,
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
-
     {
       "key": "mmys",
       "name": "萌米┃影视",
@@ -77,8 +75,6 @@
       "changeable": 1,
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/meow6.jar"
     },
-
-    
     {
       "key": "btys",
       "name": "比特┃影视",
@@ -89,8 +85,6 @@
       "changeable": 1,
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
-    
-    
     {
       "key": "ddys",
       "name": "低端┃影视",
@@ -100,11 +94,9 @@
       "quickSearch": 1,
       "changeable": 1,
       "playerType": 2,
-           "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
-    
-    
-{
+    {
       "key": "厂长",
       "name": "厂长┃不卡",
       "type": 3,
@@ -117,7 +109,6 @@
       "ext": "https://www.czys.pro/",
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
-
     {
       "key": "zxys",
       "name": "在线┃影视",
@@ -129,7 +120,6 @@
       "ext": "https://www.zxzja.com/",
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/meow6.jar"
     },
-    
     {
       "key": "ynys",
       "name": "鸭奈┃影视",
@@ -152,7 +142,6 @@
       "ext": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/素白影视.json",
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
     },
-
     {
       "key": "nfys",
       "name": "奈飞┃影视",
@@ -164,7 +153,6 @@
       "ext": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/奈飞影视.json",
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
     },
-    
     {
       "key": "qyys",
       "name": "奇优┃影视",
@@ -186,7 +174,6 @@
       "ext": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/蓝光影视.json",
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/meow2.jar"
     },
-
     {
       "key": "dgys",
       "name": "达龟┃影视",
@@ -218,7 +205,6 @@
       "filterable": 1,
       "ext": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/TVB云播.json"
     },
-
     {
       "key": "vdys",
       "name": "VID ┃影视",
@@ -229,31 +215,41 @@
       "filterable": 1,
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/meow3.jar"
     },
-    
     {
       "key": "lzzy",
       "name": "量子┃资源",
       "type": 1,
-      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "api": "https://lzizy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
       "categories": [
         "国产剧",
-        "国产动漫",
-        "泰国剧",
-        "台湾剧",
-        "香港剧",
         "欧美剧",
+        "香港剧",
         "韩国剧",
+        "台湾剧",
         "日本剧",
-        "动漫",
-        "体育",
-        "剧情片",
+        "海外剧",
+        "泰国剧",
         "动作片",
+        "喜剧片",
+        "科幻片",
+        "恐怖片",
         "爱情片",
-        "喜剧片"
+        "剧情片",
+        "战争片",
+        "记录片",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "短剧"
       ]
     },
     {
@@ -293,7 +289,6 @@
         "欧美综艺"
       ]
     },
-
     {
       "key": "bfzy",
       "name": "暴风┃资源",
@@ -323,9 +318,6 @@
       ],
       "jar": "https://gh.con.sh/https://raw.githubusercontent.com/wo13468733/666/main/meow2.jar"
     },
-    
-
-    
     {
       "key": "jjjx",
       "name": "急救┃教学",
@@ -335,21 +327,78 @@
       "quickSearch": 0,
       "changeable": 0
     },
-    
-{"key":"dr_兔小贝","name":"📚儿童┃启蒙","type":3,"api":"https://codeberg.org/wo13468733/666/raw/branch/main/rt.js","ext":"https://codeberg.org/wo13468733/666/raw/branch/main/rt1.js","style":{"type":"rect","ratio":1.597},
-"searchable":0,"quickSearch":0,"changeable":0},
-{"key":"少儿教育","name":"📚少儿┃教育","type":3,"api":"csp_Bili","style":{"type":"rect","ratio":1.597},
-"searchable":0,"quickSearch":0,"changeable":0,"ext":"https://codeberg.org/wo13468733/666/raw/branch/main/sr.js"},
-{"key":"小学课堂","name":"📚小学┃课堂","type":3,"api":"csp_Bili","style":{"type":"rect","ratio":1.597},
-"searchable":0,"quickSearch":0,"changeable":0,"ext":"https://codeberg.org/wo13468733/666/raw/branch/main/xx.js"},
-{"key":"初中课堂","name":"📚初中┃课堂","type":3,"api":"csp_Bili","style":{"type":"rect","ratio":1.597},
-"searchable":0,"quickSearch":0,"changeable":0,"ext":"https://codeberg.org/wo13468733/666/raw/branch/main/cz.js"},
-{"key":"高中教育","name":"📚高中┃课堂","type":3,"api":"csp_Bili","style":{"type":"rect","ratio":1.597},
-"searchable":0,"quickSearch":0,"changeable":0,"ext":"https://codeberg.org/wo13468733/666/raw/branch/main/gz.js"}
-    
+    {
+      "key": "dr_兔小贝",
+      "name": "📚儿童┃启蒙",
+      "type": 3,
+      "api": "https://codeberg.org/wo13468733/666/raw/branch/main/rt.js",
+      "ext": "https://codeberg.org/wo13468733/666/raw/branch/main/rt1.js",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "少儿教育",
+      "name": "📚少儿┃教育",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "https://codeberg.org/wo13468733/666/raw/branch/main/sr.js"
+    },
+    {
+      "key": "小学课堂",
+      "name": "📚小学┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "https://codeberg.org/wo13468733/666/raw/branch/main/xx.js"
+    },
+    {
+      "key": "初中课堂",
+      "name": "📚初中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "https://codeberg.org/wo13468733/666/raw/branch/main/cz.js"
+    },
+    {
+      "key": "高中教育",
+      "name": "📚高中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "https://codeberg.org/wo13468733/666/raw/branch/main/gz.js"
+    }
   ],
-
-   "lives": [
+  "lives": [
     {
       "name": "直播",
       "type": 0,
