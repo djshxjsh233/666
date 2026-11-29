@@ -38,6 +38,17 @@
       ]
     },
     {
+      "key": "auete",
+      "name": "Auete奥特┃不卡",
+      "type": 3,
+      "api": "assets://js/lib/难.js",
+      "ext": "https://raw.githubusercontent.com/djshxjsh233/666/main/auete.js?v=1795928384",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "key": "hnzy",
       "name": "红牛┃资源",
       "type": 1,
