@@ -341,12 +341,12 @@
       "key": "libvio",
       "name": "立播┃不卡",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/djshxjsh233/666/main/立播.js",
+      "api": "assets://js/lib/难.js",
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/djshxjsh233/TV/fongmi/app/src/main/assets/js/lib/难.js"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/djshxjsh233/666/main/立播.js"
     }
   ],
   "lives": [
