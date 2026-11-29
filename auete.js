@@ -18,7 +18,7 @@ var rule = {
     limit:20,
     play_parse:true,
     推荐:'',
-    lazy:'',
+    lazy:'js:let h=getHtml(input);let m=h.match(/now=base64decode\\("([^"]*)"\\)/);if(m){input=base64Decode(m[1])}',
     一级:'li[data-tid];h2 a&&Text;img&&src;.hdtag&&Text;a.pic&&href',
     二级:{
         title:'h1.detail-title&&Text',
