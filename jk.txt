@@ -352,15 +352,11 @@
       "key": "libvio",
       "name": "立播┃不卡",
       "type": 3,
-      "api": "csp_LibvioGuard",
+      "api": "assets://js/lib/立播.js",
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "siteUrl": "https://www.libvio.pw/"
-      }
+      "changeable": 1
     }
   ],
   "lives": [
