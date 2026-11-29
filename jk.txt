@@ -373,5 +373,5 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     }
   ],
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/djshxjsh233/666/main/guard_spider.jar;md5;fa149671d3bfb3a718b98c77f47cef45"
+  "spider": "assets://guard_spider.jar"
 }
