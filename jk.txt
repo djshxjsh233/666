@@ -338,17 +338,6 @@
       ]
     },
     {
-      "key": "czys",
-      "name": "厂长┃不卡",
-      "type": 3,
-      "api": "csp_NewCzGuard",
-      "timeout": 10,
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "libvio",
       "name": "立播┃不卡",
       "type": 3,
@@ -356,7 +345,8 @@
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1
+      "changeable": 1,
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/djshxjsh233/TV/fongmi/app/src/main/assets/js/lib/难.js"
     }
   ],
   "lives": [
