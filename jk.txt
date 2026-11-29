@@ -352,7 +352,7 @@
       "key": "libvio",
       "name": "立播┃不卡",
       "type": 3,
-      "api": "assets://js/lib/立播.js",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/djshxjsh233/666/main/立播.js",
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
