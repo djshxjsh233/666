@@ -346,7 +346,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://ghfast.top/https://raw.githubusercontent.com/djshxjsh233/666/main/立播.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/djshxjsh233/666/main/立播.js?v=1795926594"
     }
   ],
   "lives": [
