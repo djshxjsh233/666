@@ -18,7 +18,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "短剧",
@@ -28,7 +28,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "ngys",
@@ -39,7 +39,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "playerType": 2,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "文采",
@@ -50,7 +50,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "mmys",
@@ -63,7 +63,7 @@
       "timeout": 15,
       "playerType": 1,
       "ext": "AO7TcBkd8Iifux0Y8Qze6tVlMg==",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "pgys",
@@ -73,7 +73,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow6.jar"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow6.jar"
     },
     {
       "key": "btys",
@@ -83,7 +83,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "ddys",
@@ -94,7 +94,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "playerType": 2,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "厂长",
@@ -107,7 +107,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "https://www.czys.pro/",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/fan.txt"
     },
     {
       "key": "zxys",
@@ -118,7 +118,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "https://www.zxzja.com/",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow6.jar"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow6.jar"
     },
     {
       "key": "ynys",
@@ -128,8 +128,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/鸭奈影视.json",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/鸭奈影视.json",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
     },
     {
       "key": "sbys",
@@ -139,8 +139,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/素白影视.json",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/素白影视.json",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
     },
     {
       "key": "nfys",
@@ -150,8 +150,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/奈飞影视.json",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/奈飞影视.json",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
     },
     {
       "key": "qyys",
@@ -161,7 +161,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/奇优影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/奇优影视.json"
     },
     {
       "key": "lgys",
@@ -171,8 +171,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/蓝光影视.json",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow2.jar"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/蓝光影视.json",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow2.jar"
     },
     {
       "key": "dgys",
@@ -182,7 +182,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/达龟影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/达龟影视.json"
     },
     {
       "key": "Akys",
@@ -192,8 +192,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/爱看影视.json",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/爱看影视.json",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow4.jar"
     },
     {
       "key": "tvys",
@@ -203,7 +203,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/TVB云播.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/TVB云播.json"
     },
     {
       "key": "vdys",
@@ -213,7 +213,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow3.jar"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow3.jar"
     },
     {
       "key": "lzzy",
@@ -418,7 +418,7 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     }
   ],
-  "spider": "https://ghproxy.net/https://raw.githubusercontent.com/wo13468733/666/main/meow1.jar",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wo13468733/666/main/meow1.jar",
   "wallpaper": "http://tool.teyonds.com/api",
   "doh": [
     {
