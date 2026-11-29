@@ -18,20 +18,15 @@ var rule = {
     limit:20,
     play_parse:true,
     推荐:'',
-    lazy:'',
-    一级:'',
-    二级:'',
-    搜索:'',
+    lazy:'js:var h=getHtml(input);var m=h.match(/now=base64decode\\("([^"]*)"\\)/);if(m){input=base64Decode(m[1])}',
+    一级:'li[data-tid];h2 a&&Text;img&&src;.hdtag&&Text;a.pic&&href',
+    二级:{
+        title:'h1.detail-title&&Text',
+        img:'.detail-poster img&&src',
+        content:'meta[property=og:description]&&content',
+        lists:'.play-card:eq(0) .episode-list li',
+        list_text:'a&&Text',
+        list_url:'a&&href'
+    },
+    搜索:'li[data-tid];h2 a&&Text;img&&src;.hdtag&&Text;a.pic&&href',
 };
-
-// 列表解析：用引擎全局 pdfa/pdfh/pd
-var LIST = 'js:var html=getHtml(input);var arr=pdfa(html,"li[data-tid]");var d=[];for(var i=0;i<arr.length;i++){var it=arr[i];d.push({vod_id:pd(it,"a.pic&&href",MY_URL),vod_name:pdfh(it,"h2 a&&Text"),vod_pic:pd(it,"img&&src",MY_URL),vod_remarks:pdfh(it,".hdtag&&Text")});}setResult2({page:MY_PAGE,pagecount:1,limit:MY_LIMIT,total:d.length,list:d});';
-
-rule.一级 = LIST;
-rule.搜索 = LIST;
-
-// 详情：标题/图/简介/剧集
-rule.二级 = 'js:var html=getHtml(input);var nm=pdfh(html,".detail-main-card&&data-pname")||pdfh(html,"h1.detail-title&&Text");var pic=pd(html,".detail-poster img&&src",input);var desc=pdfh(html,"meta[property=og:description]&&content");var arr=pdfa(html,".episode-list a");var eps=[];for(var i=0;i<arr.length;i++){var u=pd(arr[i],"body&&href",input);if(u)eps.push(pdfh(arr[i],"body&&Text")+"$"+u);}setResult2({list:[{vod_id:input,vod_name:nm,vod_pic:pic,vod_remarks:"",vod_content:desc,vod_play_from:"Auete",vod_play_url:eps.join("#")}]});';
-
-// 播放：取播放页 base64 m3u8，赋值给 input
-rule.lazy = 'js:var h=getHtml(input);var m=h.match(/now=base64decode\\("([^"]*)"\\)/);if(m){input=base64Decode(m[1])}';
