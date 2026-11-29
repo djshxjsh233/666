@@ -20,20 +20,18 @@ var rule = {
     推荐:'',
     lazy:'',
     一级:'',
-    二级:{
-        title:'h1.detail-title&&Text',
-        img:'.detail-poster img&&src',
-        content:'meta[property=og:description]&&content',
-        tabs:'.play-card .card-header b',
-        lists:'.play-card:eq(#id) .episode-list a',
-        list_text:'body&&Text',
-        list_url:'body&&href'
-    },
+    二级:'',
     搜索:'',
 };
 
-var PROBE = 'js:var r=[];r.push("dollar="+(typeof $));r.push("pdfa="+(typeof pdfa));r.push("pdfh="+(typeof pdfh));r.push("pd="+(typeof pd));r.push("getHtml="+(typeof getHtml));r.push("request="+(typeof request));r.push("cheerio="+(typeof cheerio));r.push("HOST="+(typeof HOST));r.push("b64="+(typeof base64Decode));var d=[{vod_id:"z",vod_name:"PROBE "+r.join(" | "),vod_pic:"",vod_remarks:"probe",vod_content:""}];setResult2({page:1,pagecount:1,limit:20,total:1,list:d});';
+// 列表解析：用引擎全局 pdfa/pdfh/pd
+var LIST = 'js:var html=getHtml(input);var arr=pdfa(html,"li[data-tid]");var d=[];for(var i=0;i<arr.length;i++){var it=arr[i];d.push({vod_id:pd(it,"a.pic&&href",MY_URL),vod_name:pdfh(it,"h2 a&&Text"),vod_pic:pd(it,"img&&src",MY_URL),vod_remarks:pdfh(it,".hdtag&&Text")});}setResult2({page:MY_PAGE,pagecount:1,limit:MY_LIMIT,total:d.length,list:d});';
 
-rule.一级 = PROBE;
-rule.搜索 = PROBE;
-rule.lazy = '';
+rule.一级 = LIST;
+rule.搜索 = LIST;
+
+// 详情：标题/图/简介/剧集
+rule.二级 = 'js:var html=getHtml(input);var nm=pdfh(html,".detail-main-card&&data-pname")||pdfh(html,"h1.detail-title&&Text");var pic=pd(html,".detail-poster img&&src",input);var desc=pdfh(html,"meta[property=og:description]&&content");var arr=pdfa(html,".episode-list a");var eps=[];for(var i=0;i<arr.length;i++){var u=pd(arr[i],"body&&href",input);if(u)eps.push(pdfh(arr[i],"body&&Text")+"$"+u);}setResult2({list:[{vod_id:input,vod_name:nm,vod_pic:pic,vod_remarks:"",vod_content:desc,vod_play_from:"Auete",vod_play_url:eps.join("#")}]});';
+
+// 播放：取播放页 base64 m3u8，赋值给 input
+rule.lazy = 'js:var h=getHtml(input);var m=h.match(/now=base64decode\\("([^"]*)"\\)/);if(m){input=base64Decode(m[1])}';
